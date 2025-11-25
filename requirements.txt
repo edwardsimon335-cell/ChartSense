@@ -1,0 +1,9 @@
+streamlit
+akshare
+mplfinance
+streamlit-lightweight-charts-ntf
+pandas
+matplotlib
+openai
+
+
